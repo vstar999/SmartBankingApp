@@ -84,12 +84,12 @@ BankingTransactionApp/
 Create database:
 
 ```sql
-CREATE DATABASE neobank_db;
+CREATE DATABASE vivekbank_db;
 ```
 
 By default, backend uses:
 
-- DB URL: `jdbc:postgresql://localhost:5432/neobank_db`
+- DB URL: `jdbc:postgresql://localhost:5432/vivekbank_db`
 - Username: `postgres`
 - Password: `postgres`
 
