@@ -1,0 +1,9 @@
+.DS_Store
+
+# Frontend artifacts
+Frontend/node_modules/
+Frontend/dist/
+
+# Local env files
+.env
+.env.*
